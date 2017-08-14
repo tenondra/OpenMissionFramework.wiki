@@ -16,8 +16,9 @@ Před odstartováním mise (je potřeba být přihlášen či zvolen administrá
  - Počasí - slunečno/oblačno/zataženo/déšť/bouřka → *nastaví počasí na serveru - upřednostňováno před misí*
 
 ## ColdStart ## 
-Coldstart je funkce, která zajišťuje bezpečný a klidný start mise. Všichni hráči mají zakázáno střílet, házet granáty, nebo střílet z vozidel. Zároveň jsou také nezranitelní, stejně jako vozidla, ve kterých se nacházejí. Je nutné, aby Zeus (pokud v Parametrech nevypnul ColdStart) odstratoval misi pomocí modulu. Tento modul se nachází v Moduly → 
-Coldstart script dá všem ve hře vědět jak dlouho již uplynulo od začátku mise - nepřestane, dokud Zeus misi nespustí modulem
+Coldstart je funkce, která zajišťuje bezpečný a klidný start mise. Všichni hráči mají zakázáno střílet, házet granáty, nebo střílet z vozidel. Zároveň jsou také nezranitelní, stejně jako vozidla, ve kterých se nacházejí. Je nutné, aby Zeus (pokud v Parametrech nevypnul ColdStart) odstratoval misi pomocí modulu. Tento modul se nachází v **Moduly → TFRF → 
+Coldstart** script dá všem ve hře vědět jak dlouho již uplynulo od začátku mise - nepřestane, dokud Zeus misi nespustí modulem. Jakmile je mise spuštěna - všichni hráči mohou střílet, házet granáty a dostávat zranění. **Poznámka:** Pokud by nějaký hráč zažil bug (který by se na 99% neměl stávat), který by mu i po odstartování mise znemožňoval zraňovat nepřátele či dostávat vlastní zranění, použijte modul "Safety fix". Nachází se hned pod modulem Cold start - začít misi.
+
 ***
 # MissionMaker # 
 
